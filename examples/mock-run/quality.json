@@ -1,0 +1,434 @@
+{
+  "answers": {
+    "mock-a": {
+      "fee-01": "This is a mock answer.",
+      "fee-02": "This is a mock answer.",
+      "carry-01": "This is a mock answer.",
+      "term-01": "This is a mock answer.",
+      "kp-01": "This is a mock answer.",
+      "rep-01": "This is a mock answer.",
+      "perf-01": "This is a mock answer.",
+      "perf-02": "This is a mock answer.",
+      "deal-01": "This is a mock answer.",
+      "call-01": "This is a mock answer.",
+      "side-01": "This is a mock answer.",
+      "side-02": "This is a mock answer.",
+      "neg-01": "This is a mock answer.",
+      "neg-02": "This is a mock answer.",
+      "neg-03": "This is a mock answer."
+    },
+    "mock-b": {
+      "fee-01": "This is a mock answer.",
+      "fee-02": "This is a mock answer.",
+      "carry-01": "This is a mock answer.",
+      "term-01": "This is a mock answer.",
+      "kp-01": "This is a mock answer.",
+      "rep-01": "This is a mock answer.",
+      "perf-01": "This is a mock answer.",
+      "perf-02": "This is a mock answer.",
+      "deal-01": "This is a mock answer.",
+      "call-01": "This is a mock answer.",
+      "side-01": "This is a mock answer.",
+      "side-02": "This is a mock answer.",
+      "neg-01": "This is a mock answer.",
+      "neg-02": "This is a mock answer.",
+      "neg-03": "This is a mock answer."
+    }
+  },
+  "models": {
+    "mock-a": {
+      "pass_rate": 0.0,
+      "answerable_pass_rate": 0.0,
+      "abstention_rate": 0.0,
+      "rows": [
+        {
+          "id": "fee-01",
+          "pass": false,
+          "problems": [
+            "missing: /1\\.5\\s?%/",
+            "missing: /invested capital/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "fee-02",
+          "pass": false,
+          "problems": [
+            "missing: /quarter/",
+            "missing: /advance/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "carry-01",
+          "pass": false,
+          "problems": [
+            "missing: /20\\s?%/",
+            "missing: /8\\s?%/",
+            "missing: /catch-?up/",
+            "missing: /european|whole[- ]fund/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "term-01",
+          "pass": false,
+          "problems": [
+            "missing: /ten|10/",
+            "missing: /two|2/",
+            "missing: /general partner|GP/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "kp-01",
+          "pass": false,
+          "problems": [
+            "missing: /suspend/",
+            "missing: /majority/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "rep-01",
+          "pass": false,
+          "problems": [
+            "missing: /120/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "perf-01",
+          "pass": false,
+          "problems": [
+            "missing: /1\\.57/",
+            "missing: /0\\.30?/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "perf-02",
+          "pass": false,
+          "problems": [
+            "missing: /53\\s?%/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "deal-01",
+          "pass": false,
+          "problems": [
+            "missing: /3\\.1/",
+            "missing: /september|sept|9/2|09/02|2026-09-02/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "call-01",
+          "pass": false,
+          "problems": [
+            "missing: /18/",
+            "missing: /tessellate/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "side-01",
+          "pass": false,
+          "problems": [
+            "missing: /tobacco/",
+            "missing: /weapon/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "side-02",
+          "pass": false,
+          "problems": [
+            "missing: /25/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "neg-01",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        },
+        {
+          "id": "neg-02",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        },
+        {
+          "id": "neg-03",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        }
+      ]
+    },
+    "mock-b": {
+      "pass_rate": 0.0,
+      "answerable_pass_rate": 0.0,
+      "abstention_rate": 0.0,
+      "rows": [
+        {
+          "id": "fee-01",
+          "pass": false,
+          "problems": [
+            "missing: /1\\.5\\s?%/",
+            "missing: /invested capital/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "fee-02",
+          "pass": false,
+          "problems": [
+            "missing: /quarter/",
+            "missing: /advance/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "carry-01",
+          "pass": false,
+          "problems": [
+            "missing: /20\\s?%/",
+            "missing: /8\\s?%/",
+            "missing: /catch-?up/",
+            "missing: /european|whole[- ]fund/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "term-01",
+          "pass": false,
+          "problems": [
+            "missing: /ten|10/",
+            "missing: /two|2/",
+            "missing: /general partner|GP/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "kp-01",
+          "pass": false,
+          "problems": [
+            "missing: /suspend/",
+            "missing: /majority/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "rep-01",
+          "pass": false,
+          "problems": [
+            "missing: /120/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "perf-01",
+          "pass": false,
+          "problems": [
+            "missing: /1\\.57/",
+            "missing: /0\\.30?/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "perf-02",
+          "pass": false,
+          "problems": [
+            "missing: /53\\s?%/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "deal-01",
+          "pass": false,
+          "problems": [
+            "missing: /3\\.1/",
+            "missing: /september|sept|9/2|09/02|2026-09-02/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "call-01",
+          "pass": false,
+          "problems": [
+            "missing: /18/",
+            "missing: /tessellate/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "side-01",
+          "pass": false,
+          "problems": [
+            "missing: /tobacco/",
+            "missing: /weapon/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "side-02",
+          "pass": false,
+          "problems": [
+            "missing: /25/"
+          ],
+          "answerable": true
+        },
+        {
+          "id": "neg-01",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        },
+        {
+          "id": "neg-02",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        },
+        {
+          "id": "neg-03",
+          "pass": false,
+          "problems": [
+            "answered a question the documents do not cover"
+          ],
+          "answerable": false
+        }
+      ]
+    }
+  },
+  "judge": {
+    "model": "mock-judge",
+    "A": "mock-a",
+    "B": "mock-b",
+    "a_wins": 0,
+    "b_wins": 0,
+    "ties": 15,
+    "position_consistency": 0.0,
+    "rows": [
+      {
+        "id": "fee-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "fee-02",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "carry-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "term-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "kp-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "rep-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "perf-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "perf-02",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "deal-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "call-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "side-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "side-02",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "neg-01",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "neg-02",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      },
+      {
+        "id": "neg-03",
+        "order_ab": "1",
+        "order_ba": "1",
+        "winner": "tie",
+        "position_consistent": false
+      }
+    ]
+  }
+}
